@@ -16,7 +16,11 @@
 
 5.To see all commit details
 
-"git show"
+"git show" 
+
+5 . To see the list of commit details
+
+"git log --oneline"
 
 6.To check the root directory 
 
