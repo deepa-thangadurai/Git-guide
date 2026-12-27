@@ -38,7 +38,6 @@
 
 "git remote -v"
 
-10."remote: Permission to deepa-thangadurai/Git-guide.git denied to Deepathangadurai.
-fatal: unable to access 'https://github.com/deepa-thangadurai/Git-guide.git/': The requested URL returned error: 403"
+10. push the changes to github
 
-for permision we want to set the 
+"git push origin <branch name>

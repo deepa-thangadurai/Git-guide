@@ -1,0 +1,66 @@
+GitHub 403 Permission Denied Error – Notes
+
+1. Error message
+remote: Permission to username/repository.git denied to username.
+fatal: unable to access 'https://github.com/username/repository.git/':
+The requested URL returned error: 403
+
+
+2. Why does this error occur?
+This error occurs when GitHub does not allow the currently authenticated account to push code to the specified repository.
+
+Possible reasons:
+1. Git is logged into the wrong GitHub account.
+2. The authenticated account does not have write permission.
+3. The remote URL points to the wrong repository.
+4. Saved GitHub credentials belong to another account.
+3. How to fix this error
+Step 1: Check the remote URL
+git remote -v
+
+
+Purpose: Displays the connected GitHub repository URL.
+
+Step 2: Remove old saved credentials (if the wrong account is being used)
+1. Open Windows Credential Manager.
+2. Select Windows Credentials.
+3. Find git:https://github.com.
+4. Remove the outdated GitHub credential.
+Purpose: Removes the saved login credential so Git can request authentication again.
+
+Step 3: Update the remote URL (if necessary)
+git remote set-url origin https://github.com/SECOND-USERNAME/REPOSITORY.git
+
+
+Purpose: Changes the remote repository address.
+
+Step 4: Push the code again
+git push -u origin main
+
+
+Purpose: Uploads your local commits to the GitHub repository and sets the upstream branch.
+
+Important commands
+
+# Check remote URL
+git remote -v
+
+# Change remote URL
+git remote set-url origin <repository-url>
+
+# Add a remote
+git remote add origin <repository-url>
+
+# Push code
+git push -u origin main
+
+# Check current branch
+git branch
+
+# Check Git commit identity
+git config user.name
+git config user.email
+
+# Check global Git identity
+git config --global user.name
+git config --global user.email
