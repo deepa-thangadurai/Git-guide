@@ -1,0 +1,40 @@
+1.First create the blank git repository 
+
+"git init"
+
+2.List the files modified 
+
+"git status"
+
+3. To stage the changes (it is the process before commit)
+
+"git add ."
+
+4.To commit the changes 
+
+"git commit -m "Initial commit"
+
+5.To see all commit details
+
+"git show"
+
+6.To check the root directory 
+
+"git rev-parse --show-toplevel"
+
+7.To chack the current branch 
+
+"git branch"
+
+8. Connect to the Github
+
+"git remote add origin https://github.com/your-username/git_practice.git
+
+9.To verify the connection
+
+"git remote -v"
+
+10."remote: Permission to deepa-thangadurai/Git-guide.git denied to Deepathangadurai.
+fatal: unable to access 'https://github.com/deepa-thangadurai/Git-guide.git/': The requested URL returned error: 403"
+
+for permision we want to set the 
